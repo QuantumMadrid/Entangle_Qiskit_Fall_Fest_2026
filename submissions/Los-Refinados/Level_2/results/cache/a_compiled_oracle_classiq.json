@@ -1,0 +1,33 @@
+{
+ "N": 32768,
+ "factibles": 6132,
+ "theta": 0.44736309507292593,
+ "oraculo": {
+  "synth_s": 31.7,
+  "width": 26,
+  "depth": 34656,
+  "cx": 20876,
+  "comprobacion": {
+   "planes_distintos": 1941,
+   "discrepancias_con_refinery": 0
+  }
+ },
+ "grover": {
+  "0": {
+   "synth_s": 5.7,
+   "width": 15,
+   "depth": 1,
+   "cx": 0,
+   "P_feasible_medida": 0.179,
+   "P_feasible_teoria": 0.18713378906250003,
+   "mejor_margen_muestra": 17310.91434722846,
+   "mejor_plan": [
+    551,
+    1,
+    2,
+    0
+   ],
+   "llamadas_oraculo_por_shot": 0
+  }
+ }
+}

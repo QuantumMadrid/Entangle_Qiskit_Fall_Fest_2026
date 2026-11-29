@@ -1,0 +1,5 @@
+"Nivel, método","Mejor plan, factible",Gap al óptimo,"P(factible), P(óptimo)",Consultas al óptimo (90 %),Llamadas LP,Anchura / profundidad / 2q
+"2a, Grover Dürr-Høyer (15 qubits)","11100100111010011 · 20,375.43 · sí",0 % (discreto de su tamaño) · 9.78% (continuo),1.000 de las ejecuciones acaban en el óptimo,611 oráculos (732 con verificaciones),0,"15 / 51,246 / 39,634"
+"2b oficial, QAOA p=2 (11 q + LP)","11100100111 + LP · 20,612.12 · sí",0 % (mixed-integer) · 8.73% (continuo),"0.643, 0.0055","15,418 shots","2,048 (tabla)","11 / 8,151 / 4,092"
+"2b oficial, CVaR-VQE + LP por muestra (11 q)","11100100111 + LP · 20,612.12 · sí",0 % (mixed-integer) · 8.73% (continuo),"0.693, 0.0005","39,605 shots","2,024",11 / 25 / 22
+"2b con la fórmula, QAOA p=2 (9 q + severidad clásica)","111010001, z = 0.680 · 22,226.07 · sí",0 % (su codificación) · 1.59% (continuo),"0.730, 0.0095","11,242 shots",0 (fórmula),"9 / 7,394 / 3,842"

@@ -1,0 +1,4 @@
+escalón,margen_keur,gap_vs_continuo_pct
+discreto (14 bits),16892.333,12.000162664207755
+mixed-integer (8 bits + LP),17444.261169600974,9.124918069756099
+continuo,19195.86843728104,0.0

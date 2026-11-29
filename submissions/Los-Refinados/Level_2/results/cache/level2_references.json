@@ -1,0 +1,23 @@
+{
+ "discreto_17q": {
+  "margin": 20375.42646431274,
+  "bits": "11100100111010011",
+  "n_optimos": 1
+ },
+ "discreto_15q_import50": {
+  "margin": 20400.42646431274,
+  "bits": "111001001110100",
+  "n_optimos": 1,
+  "factibles": 6132
+ },
+ "mixed_integer_11q": {
+  "margin": 20612.11964718638,
+  "bits": "11100100111",
+  "n_optimos": 1,
+  "factibles": 1349,
+  "import_al_tope_pct": 100.0
+ },
+ "continuo": {
+  "margin": 22583.931378325233
+ }
+}
