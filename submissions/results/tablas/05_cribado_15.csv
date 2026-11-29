@@ -1,0 +1,16 @@
+qubit,indice_original,variable,puntuacion
+0,8,Weight,0.14802643727848297
+1,9,Body Mass Index (BMI),0.1570537846996869
+2,10,Total Body Water (TBW),0.14047390819076666
+3,11,Extracellular Water (ECW),0.19430814275963249
+4,14,Total Body Fat Ratio (TBFR) (%),0.20653113018400937
+5,15,Lean Mass (LM) (%),0.20590029735614834
+6,18,Bone Mass (BM),0.22227970353339188
+7,20,Obesity (%),0.19433934647706907
+8,23,Visceral Muscle Area (VMA) (Kg),0.19696830083807626
+9,24,Hepatic Fat Accumulation (HFA),0.21320028837131222
+10,28,High Density Lipoprotein (HDL),0.15659275920298077
+11,30,Aspartat Aminotransferaz (AST),0.1802387081483241
+12,35,C-Reactive Protein (CRP),0.3693845911088016
+13,36,Hemoglobin (HGB),0.14575494886262108
+14,37,Vitamin D,0.2792058022144439

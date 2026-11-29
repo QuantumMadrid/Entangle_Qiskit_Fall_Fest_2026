@@ -1,0 +1,6 @@
+K,AUC,precision,sensibilidad,especificidad,panel_mas_frecuente,veces
+1,0.803 ± 0.025,72%,53%,91%,C-Reactive Protein (CRP),10/10
+2,0.819 ± 0.023,75%,70%,80%,"C-Reactive Protein (CRP), Vitamin D",10/10
+3,0.800 ± 0.032,73%,68%,78%,"Hepatic Fat Accumulation (HFA), C-Reactive Protein (CRP), Vitamin D",5/10
+4,0.802 ± 0.034,73%,69%,77%,"Hepatic Fat Accumulation (HFA), High Density Lipoprotein (HDL), C-Reactive Protein (CRP), Vitamin D",2/10
+todas,0.841 ± 0.029,77%,71%,82%,las 38 variables,—

@@ -1,0 +1,8 @@
+M,E_mejor,es_optimo,E_azar_mediana,panel
+1,-3.825778243408413,False,-1.5096836965735556,Bone Mass (BM) + Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Vitamin D
+2,-3.868369607921899,False,-1.9559141163317768,Extracellular Water (ECW) + Bone Mass (BM) + Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP)
+5,-3.8800028698075897,False,-2.4334930461180595,Extracellular Water (ECW) + Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Vitamin D
+10,-3.8800028698075897,False,-2.8098677443355413,Extracellular Water (ECW) + Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Vitamin D
+20,-3.9521715795107673,True,-3.0949894848320727,Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Hemoglobin (HGB) + Vitamin D
+50,-3.9521715795107673,True,-3.432324041685544,Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Hemoglobin (HGB) + Vitamin D
+100,-3.9521715795107673,True,-3.5905517327898044,Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Hemoglobin (HGB) + Vitamin D

@@ -1,0 +1,13 @@
+# Probado con Python 3.13
+qiskit>=2.6,<3
+qiskit-aer           # simulación con Aer (notebooks 09–11)
+qiskit-ibm-runtime   # FakeKingston y envío a IBM (notebooks 09–11)
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+pandas               # notebooks 08, 12 y 13
+scikit-learn         # validación predictiva (05, 08, 12, 13)
+jupyterlab
+onnxruntime          # notebook 06 (GPT-2 en ONNX)
+tokenizers           # notebook 06
+# mthree             # opcional: corrección de lectura M3 al enviar a IBM (09 y 11)

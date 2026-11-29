@@ -1,0 +1,6 @@
+metodo,variables,AUC_logística,sd_logística,AUC_random forest,sd_random forest
+QAOA (HUBO + cribado),Hepatic Fat Accumulation (HFA) + C-Reactive Protein (CRP) + Hemoglobin (HGB) + Vitamin D,0.8377865537939883,0.04359472982556308,0.8201884966092376,0.05173219375108666
+Top-4 información individual,Hepatic Fat Accumulation (HFA) + Aspartat Aminotransferaz (AST) + C-Reactive Protein (CRP) + Vitamin D,0.8396728945197947,0.03971191119459961,0.8077635859604105,0.04247264494847166
+Greedy por información conjunta,Visceral Fat Rating (VFR) + C-Reactive Protein (CRP) + Hemoglobin (HGB) + Vitamin D,0.821980913596652,0.0428784893546626,0.8262786286504153,0.05078626603548964
+Las 38 variables,todas,0.8678146192265398,0.037503809023494775,0.8411958165322581,0.04688489217926007
+Panel de 4 al azar (100 paneles),-,0.6482872086540812,0.07774728426455171,0.6274630242699168,0.0789007050616974
