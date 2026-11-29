@@ -1,0 +1,18 @@
+{
+  "mode": "mixed_integer",
+  "n": 11,
+  "N": 2048,
+  "instance_fingerprint": "22c1a441626393fe5c1b49a13a5fb3d011e15efcf1d988f9b4040600dca4d54c",
+  "optimum_kEUR": 20612.11964718638,
+  "feasible_candidates": 1349,
+  "optimal_candidates": 1,
+  "one_optimal_bits": "11100100111",
+  "reference_wall_seconds": 5.1683587029983755,
+  "distinct_scored_candidates": 2048,
+  "scoring_requests": 2048,
+  "complete_plan_calls": 2048,
+  "internal_LP_solves": null,
+  "external_evaluator_calls": 1349,
+  "completion_seconds": 5.092332160922524,
+  "external_evaluation_seconds": 0.037854225069168024
+}

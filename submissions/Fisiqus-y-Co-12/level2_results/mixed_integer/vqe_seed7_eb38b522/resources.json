@@ -1,0 +1,13 @@
+{
+  "width": 11,
+  "depth": 12,
+  "two_qubit_gates": 10,
+  "count_ops": {
+    "ry": 22,
+    "cx": 10
+  },
+  "metrics_status": "measured",
+  "logical_RY_before_synthesis": 22,
+  "logical_CX_before_synthesis": 10,
+  "unclassified_operations": []
+}
