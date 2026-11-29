@@ -8,6 +8,8 @@ $$f(x) = \underbrace{q\,x^T\Sigma x}_{\text{riesgo}} - \underbrace{\mu^T x}_{\te
 
 donde $\mu$ y $\Sigma$ se estiman con precios mensuales reales.
 
+Resumen en diapositivas: [`slides.pdf`](slides.pdf).
+
 ## Qué hemos hecho
 
 ### 1. Beginner: QAOA con penalización · [`beginner_solution.ipynb`](notebooks/beginner_solution.ipynb)
@@ -42,6 +44,7 @@ Un asesor de carteras: partiendo de las acciones que tienes, recomienda hasta 3 
 
 | Ruta | Contenido |
 |---|---|
+| [`slides.pdf`](slides.pdf) | Presentación del proyecto |
 | `notebooks/` | Las soluciones (Beginner, Intermediate, máquina de Born, ruido) |
 | `src/quantum/` | Datos, Hamiltoniano, simulador QAOA rápido (verificado contra Qiskit), mixer XY y máquina de Born |
 | `ibm_sim.py`, `results/ibm/` | Ejecución en `ibm_fez` y su resultado |
