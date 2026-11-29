@@ -1,0 +1,110 @@
+Variable,Regla,Nivel,Significado,Pacientes
+Age,Terciles,0,<= 43.0,109
+Age,Terciles,1,"(43.0, 53.0]",106
+Age,Terciles,2,> 53.0,104
+Gender,Categorica,0,0.0,162
+Gender,Categorica,1,1.0,157
+Comorbidity,Categorica,0,0.0,217
+Comorbidity,Categorica,1,1.0 + 2.0 + 3.0,102
+Coronary Artery Disease (CAD),Categorica,0,0.0,307
+Coronary Artery Disease (CAD),Categorica,1,1.0,12
+Hypothyroidism,Categorica,0,0.0,310
+Hypothyroidism,Categorica,1,1.0,9
+Hyperlipidemia,Categorica,0,0.0,311
+Hyperlipidemia,Categorica,1,1.0,8
+Diabetes Mellitus (DM),Categorica,0,0.0,276
+Diabetes Mellitus (DM),Categorica,1,1.0,43
+Height,Terciles,0,<= 163.0,118
+Height,Terciles,1,"(163.0, 172.0]",96
+Height,Terciles,2,> 172.0,105
+Weight,Terciles,0,<= 72.7,107
+Weight,Terciles,1,"(72.7, 87.8]",106
+Weight,Terciles,2,> 87.8,106
+Body Mass Index (BMI),Terciles,0,<= 26.2,107
+Body Mass Index (BMI),Terciles,1,"(26.2, 30.6]",106
+Body Mass Index (BMI),Terciles,2,> 30.6,106
+Total Body Water (TBW),Terciles,0,<= 35.9,107
+Total Body Water (TBW),Terciles,1,"(35.9, 44.4]",106
+Total Body Water (TBW),Terciles,2,> 44.4,106
+Extracellular Water (ECW),Terciles,0,<= 15.7,111
+Extracellular Water (ECW),Terciles,1,"(15.7, 18.6]",103
+Extracellular Water (ECW),Terciles,2,> 18.6,105
+Intracellular Water (ICW),Terciles,0,<= 20.3,107
+Intracellular Water (ICW),Terciles,1,"(20.3, 25.9]",106
+Intracellular Water (ICW),Terciles,2,> 25.9,106
+Extracellular Fluid/Total Body Water (ECF/TBW),Terciles,0,<= 41.0,124
+Extracellular Fluid/Total Body Water (ECF/TBW),Terciles,1,"(41.0, 43.0]",91
+Extracellular Fluid/Total Body Water (ECF/TBW),Terciles,2,> 43.0,104
+Total Body Fat Ratio (TBFR) (%),Terciles,0,<= 23.6,107
+Total Body Fat Ratio (TBFR) (%),Terciles,1,"(23.6, 32.1]",107
+Total Body Fat Ratio (TBFR) (%),Terciles,2,> 32.1,105
+Lean Mass (LM) (%),Terciles,0,<= 67.85,107
+Lean Mass (LM) (%),Terciles,1,"(67.85, 76.25]",106
+Lean Mass (LM) (%),Terciles,2,> 76.25,106
+Body Protein Content (Protein) (%),Terciles,0,<= 14.97,107
+Body Protein Content (Protein) (%),Terciles,1,"(14.97, 16.83]",106
+Body Protein Content (Protein) (%),Terciles,2,> 16.83,106
+Visceral Fat Rating (VFR),Terciles,0,<= 7.0,117
+Visceral Fat Rating (VFR),Terciles,1,"(7.0, 11.0]",120
+Visceral Fat Rating (VFR),Terciles,2,> 11.0,82
+Bone Mass (BM),Terciles,0,<= 2.5,117
+Bone Mass (BM),Terciles,1,"(2.5, 3.1]",114
+Bone Mass (BM),Terciles,2,> 3.1,88
+Muscle Mass (MM),Terciles,0,<= 48.6,109
+Muscle Mass (MM),Terciles,1,"(48.6, 59.4]",104
+Muscle Mass (MM),Terciles,2,> 59.4,106
+Obesity (%),Terciles,0,<= 16.4,107
+Obesity (%),Terciles,1,"(16.4, 35.5]",106
+Obesity (%),Terciles,2,> 35.5,106
+Total Fat Content (TFC),Terciles,0,<= 18.7,107
+Total Fat Content (TFC),Terciles,1,"(18.7, 26.5]",107
+Total Fat Content (TFC),Terciles,2,> 26.5,105
+Visceral Fat Area (VFA),Terciles,0,<= 9.4,108
+Visceral Fat Area (VFA),Terciles,1,"(9.4, 14.0]",106
+Visceral Fat Area (VFA),Terciles,2,> 14.0,105
+Visceral Muscle Area (VMA) (Kg),Terciles,0,<= 28.5,108
+Visceral Muscle Area (VMA) (Kg),Terciles,1,"(28.5, 32.3]",106
+Visceral Muscle Area (VMA) (Kg),Terciles,2,> 32.3,105
+Hepatic Fat Accumulation (HFA),Categorica,0,0.0,129
+Hepatic Fat Accumulation (HFA),Categorica,1,1.0,41
+Hepatic Fat Accumulation (HFA),Categorica,2,2.0,122
+Hepatic Fat Accumulation (HFA),Categorica,3,3.0 + 4.0,27
+Glucose,Terciles,0,<= 94.0,117
+Glucose,Terciles,1,"(94.0, 103.0]",100
+Glucose,Terciles,2,> 103.0,102
+Total Cholesterol (TC),Terciles,0,<= 183.0,114
+Total Cholesterol (TC),Terciles,1,"(183.0, 220.0]",99
+Total Cholesterol (TC),Terciles,2,> 220.0,106
+Low Density Lipoprotein (LDL),Terciles,0,<= 108.0,110
+Low Density Lipoprotein (LDL),Terciles,1,"(108.0, 140.0]",103
+Low Density Lipoprotein (LDL),Terciles,2,> 140.0,106
+High Density Lipoprotein (HDL),Terciles,0,<= 42.0,108
+High Density Lipoprotein (HDL),Terciles,1,"(42.0, 53.0]",107
+High Density Lipoprotein (HDL),Terciles,2,> 53.0,104
+Triglyceride,Terciles,0,<= 97.0,107
+Triglyceride,Terciles,1,"(97.0, 149.0]",106
+Triglyceride,Terciles,2,> 149.0,106
+Aspartat Aminotransferaz (AST),Terciles,0,<= 16.0,122
+Aspartat Aminotransferaz (AST),Terciles,1,"(16.0, 21.0]",95
+Aspartat Aminotransferaz (AST),Terciles,2,> 21.0,102
+Alanin Aminotransferaz (ALT),Terciles,0,<= 16.0,121
+Alanin Aminotransferaz (ALT),Terciles,1,"(16.0, 25.0]",94
+Alanin Aminotransferaz (ALT),Terciles,2,> 25.0,104
+Alkaline Phosphatase (ALP),Terciles,0,<= 63.0,112
+Alkaline Phosphatase (ALP),Terciles,1,"(63.0, 79.0]",101
+Alkaline Phosphatase (ALP),Terciles,2,> 79.0,106
+Creatinine,Terciles,0,<= 0.7,117
+Creatinine,Terciles,1,"(0.7, 0.87]",99
+Creatinine,Terciles,2,> 0.87,103
+Glomerular Filtration Rate (GFR),Terciles,0,<= 98.23,107
+Glomerular Filtration Rate (GFR),Terciles,1,"(98.23, 107.7]",106
+Glomerular Filtration Rate (GFR),Terciles,2,> 107.7,106
+C-Reactive Protein (CRP),Ceros + mediana,0,= 0,125
+C-Reactive Protein (CRP),Ceros + mediana,1,"(0, 1.1]",98
+C-Reactive Protein (CRP),Ceros + mediana,2,> 1.1,96
+Hemoglobin (HGB),Terciles,0,<= 13.8,113
+Hemoglobin (HGB),Terciles,1,"(13.8, 15.4]",103
+Hemoglobin (HGB),Terciles,2,> 15.4,103
+Vitamin D,Terciles,0,<= 17.0,108
+Vitamin D,Terciles,1,"(17.0, 25.96]",105
+Vitamin D,Terciles,2,> 25.96,106

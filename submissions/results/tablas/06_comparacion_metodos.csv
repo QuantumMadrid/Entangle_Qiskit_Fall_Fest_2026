@@ -1,0 +1,6 @@
+metodo,prompt,KL,P_respuesta,misma_respuesta,llamadas,nota
+Autoinformación (LLMLingua),Question: capital city France?,4.056332042898111,0.00045384955545105157,False,1,
+Greedy por borrado,What city France? Answer:,0.38476675013960143,0.1334480461027122,True,35,
+QAOA + cribado top-5,city of France? Answer:,1.1927655764762204,0.023867041084884282,False,5,+ coste de construir el HUBO
+QAOA + top-5 + refinamiento local,What city France? Answer:,0.38476675013960143,0.1334480461027122,True,33,+ coste de construir el HUBO
+Exhaustivo,What city France? Answer:,0.38476675013960143,0.1334480461027122,True,126,
