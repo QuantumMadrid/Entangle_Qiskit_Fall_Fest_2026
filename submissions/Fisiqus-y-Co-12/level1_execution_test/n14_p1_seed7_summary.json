@@ -1,0 +1,49 @@
+{
+  "final_shots": 100,
+  "P_feasible": 0.41,
+  "P_optimal": 0.0,
+  "best_bits": "11000110100110",
+  "best_margin_kEUR": 10201.99999999999,
+  "gap_to_discrete": 0.3960573830337231,
+  "estimated_final_shots_90": null,
+  "method": "Classiq QAOA",
+  "plan_qubits": 14,
+  "N": 16384,
+  "p": 1,
+  "seed": 7,
+  "training_evaluations": 4,
+  "training_shots": 200,
+  "total_shots": 300,
+  "found_optimum_any_sample": false,
+  "first_success_job_end_budget": null,
+  "any_sample_best": {
+    "final_shots": 300,
+    "P_feasible": 0.31333333333333335,
+    "P_optimal": 0.0,
+    "best_bits": "11010100000011",
+    "best_margin_kEUR": 16002.999999999975,
+    "gap_to_discrete": 0.05264715748761787,
+    "estimated_final_shots_90": null
+  },
+  "params": [
+    4.903430190802367,
+    4.399116353909731
+  ],
+  "synthesis_seconds": 6.189627706997271,
+  "wall_seconds": 962.9944721139982,
+  "resources": {
+    "width": 14,
+    "depth": null,
+    "count_ops": {},
+    "two_qubit_gates": null,
+    "unclassified_operations": [],
+    "metrics_status": "not_requested"
+  },
+  "objective_preprocessing": "Full enumeration: 2^n refinery evaluations and exact tabulated Walsh/Gray phase; simulator shortcut",
+  "classical_LP_calls": 0,
+  "optimizer_success": false,
+  "optimizer_message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+  "phase_encoding": "exact reward-table Walsh/Gray CX-RZ phase",
+  "phase_preprocessing_evaluations": 16384,
+  "phase_preprocessing_seconds": 0.08392972600267967
+}

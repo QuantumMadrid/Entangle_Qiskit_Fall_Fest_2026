@@ -1,0 +1,3 @@
+scope,n,p,seed,sampled_shots,training_and_final_shots,P_feasible,P_optimal,best_margin_kEUR,gap_to_discrete,width,depth,two_qubit_gates
+Final sample,14,1,7,100,300,0.41,0.0,10202.0,0.396057,14,,
+All measured outcomes,14,1,7,300,300,0.313333,0.0,16003.0,0.052647,14,,

@@ -1,0 +1,70 @@
+[
+  {
+    "n": 10,
+    "iterations": 1,
+    "width": 23,
+    "depth": 4087,
+    "two_qubit_gates": 4162,
+    "status": "measured",
+    "count_ops": {
+      "cx": 4162,
+      "rz": 1348,
+      "u": 673,
+      "u3": 573,
+      "p": 414,
+      "s": 61,
+      "u2": 57,
+      "h": 41,
+      "t": 18,
+      "tdg": 17,
+      "u1": 12,
+      "x": 2
+    },
+    "unclassified_operations": []
+  },
+  {
+    "n": 12,
+    "iterations": 1,
+    "width": 25,
+    "depth": 7232,
+    "two_qubit_gates": 5906,
+    "status": "measured",
+    "count_ops": {
+      "cx": 5906,
+      "rz": 2218,
+      "u": 673,
+      "u3": 573,
+      "p": 413,
+      "u2": 67,
+      "s": 61,
+      "h": 41,
+      "t": 22,
+      "tdg": 21,
+      "u1": 15,
+      "x": 2
+    },
+    "unclassified_operations": []
+  },
+  {
+    "n": 14,
+    "iterations": 1,
+    "width": 27,
+    "depth": 14007,
+    "two_qubit_gates": 16950,
+    "status": "measured",
+    "count_ops": {
+      "cx": 16950,
+      "u": 6590,
+      "u3": 5596,
+      "rz": 2256,
+      "s": 534,
+      "p": 489,
+      "u1": 134,
+      "u2": 77,
+      "h": 41,
+      "t": 26,
+      "tdg": 25
+    },
+    "unclassified_operations": []
+  }
+]

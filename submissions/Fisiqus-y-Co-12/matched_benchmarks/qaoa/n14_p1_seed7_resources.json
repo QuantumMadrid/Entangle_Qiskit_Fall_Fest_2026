@@ -1,0 +1,13 @@
+{
+  "width": 14,
+  "depth": 32732,
+  "count_ops": {
+    "rz": 16383,
+    "cx": 16382,
+    "h": 14,
+    "rx": 14
+  },
+  "two_qubit_gates": 16382,
+  "unclassified_operations": [],
+  "metrics_status": "measured"
+}

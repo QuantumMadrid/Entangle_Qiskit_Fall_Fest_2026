@@ -1,0 +1,9 @@
+instance,method,n,N,Q90,evidence
+easy,QAOA p=1 twin,10,1024,2200.0,new 100-run ideal twin
+easy,QAOA p=2 twin,10,1024,2200.0,new 100-run ideal twin
+easy,QAOA p=1 twin,12,4096,15200.0,new 100-run ideal twin
+easy,QAOA p=2 twin,12,4096,12200.0,new 100-run ideal twin
+easy,QAOA p=1 twin,14,16384,108200.0,new 100-run ideal twin
+easy,QAOA p=2 twin,14,16384,286200.0,new 100-run ideal twin
+intermediate,QAOA p<=3 twin,11,2048,1000.0,existing uploaded intermediate.ipynb
+intermediate,enumeration,17,131072,131072.0,"existing reference, certainty rather than random-order Q90"

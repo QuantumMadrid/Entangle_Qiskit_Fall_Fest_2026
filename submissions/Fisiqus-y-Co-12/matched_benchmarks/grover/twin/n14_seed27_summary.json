@@ -1,0 +1,40 @@
+{
+  "method": "Grover adaptive rounded oracle",
+  "backend": "twin",
+  "n": 14,
+  "N": 16384,
+  "seed": 27,
+  "schedule": "integer_uniform",
+  "total_sampled_outcomes": 6000,
+  "total_oracle_calls": 46500,
+  "oracle_calls_to_optimum": 400,
+  "outcomes_to_optimum": 900,
+  "found_optimum_any_sample": true,
+  "logical_nonzero_iteration_shots": 4900,
+  "classical_uniform_draws": 1100,
+  "classical_evaluations": 6000,
+  "external_evaluator_calls": 0,
+  "reference_preprocessing_evaluations": 16384,
+  "upstream_quality_cases": 256,
+  "classical_LP_calls": 0,
+  "wall_seconds": 0.021692380000104095,
+  "final_threshold_kEUR": 15952.333333333318,
+  "final_iterations": 1,
+  "reference_source": "official refinery evaluation",
+  "final": {
+    "sampled_shots": 2000,
+    "P_feasible": 0.205,
+    "P_optimal": 0.001,
+    "best_bits": "11010100010011",
+    "best_margin_kEUR": 16892.33333333331,
+    "gap_to_discrete": 0.0
+  },
+  "all": {
+    "sampled_shots": 6000,
+    "P_feasible": 0.24816666666666667,
+    "P_optimal": 0.05266666666666667,
+    "best_bits": "11010100010011",
+    "best_margin_kEUR": 16892.33333333331,
+    "gap_to_discrete": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+method,margin_kEUR,logical_evaluations,reference_type
+Exact enumeration,16892.33333333331,16384.0,certified discrete
+Mixed-integer completion,17444.261169600974,256.0,LP completions
+Continuous broader ranges,19195.86845868927,,best feasible found; no global certificate
+Continuous encoding ranges,19037.536581694734,,best feasible found; no global certificate
