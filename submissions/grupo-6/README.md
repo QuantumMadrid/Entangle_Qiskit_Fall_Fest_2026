@@ -16,7 +16,7 @@ Elegimos 3 de 6 acciones (Apple, JPMorgan, J&J, Exxon, Coca-Cola y oro) con 5 a�
 
 - **Capas ($p$):** la calidad media de las carteras válidas sube de 0.64 (azar) a **0.82 con $p = 2$**, y después apenas mejora.
 - **Multa ($\lambda$):** más multa da más carteras válidas (del 45 % al 97 %), pero peores (de 0.81 a 0.63, el nivel del azar). El mejor equilibrio está entre **1.1 y 2 veces el umbral** mínimo.
-- **Ruido** ([`ruido_minimo.ipynb`](notebooks/ruido_minimo.ipynb)): con el ruido de un chip IBM simulado, $p = 1$ funciona mejor que $p = 2$, porque cada capa añade errores.
+- **Ruido:** con el ruido de un chip IBM simulado, $p = 1$ funciona mejor que $p = 2$, porque cada capa añade errores ([`ruido_minimo.ipynb`](notebooks/ruido_minimo.ipynb)). [`QAOA_ruido.ipynb`](notebooks/QAOA_ruido.ipynb) repite los experimentos de $p$ y $\lambda$ con ruido (`FakeGuadalupeV2`) sobre un dataset sintético, con un mapa de calor del rendimiento y el efecto del número de shots.
 
 ### 2. Intermediate: QAOA que respeta la restricción · [`intermediate_solution.ipynb`](notebooks/intermediate_solution.ipynb)
 
