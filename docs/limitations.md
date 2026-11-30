@@ -37,8 +37,8 @@ These are recorded as found. None was changed.
    - It describes the mapping as "parity mapping with Jordan–Wigner", but the code uses `ParityMapper`.
    - It says LiF stability is "verified". The notebooks support this only within the model described above.
 5. **Exploratory notebook prose vs stored outputs.** In `lithium_battery_bonds_VQE.ipynb`, many markdown cells quote numbers (for example, "`hea3` wins: 9 CZ instead of 137") from cells that have no stored output. Only setup, Part A, table B.1 and table D.3 have saved outputs.
-6. **Removed duplicates.** The submission originally included `submissions-equipo13/`, a byte-identical copy of the root deliverable (notebook, slides, requirements, results), and an empty `submissions/README.md` from the organizers' template. Both were removed during the documentation pass; the root originals are unchanged, and the removed copies remain in the Git history. Only `submissions-equipo13/README.md`, the team's original Spanish README, was kept.
-7. **Slide metadata.** The metadata of `presentation.pdf` includes a Canva template title and a personal name in the *Author* field. The PDF is unchanged; this note is only so the maintainer is aware of it.
+6. **Removed duplicates.** The submission originally included `submissions-equipo13/`, a copy of the root deliverable in the organizers' submission layout, and an empty `submissions/README.md` from the organizers' template. Both were removed during the documentation pass. The root originals are unchanged, and the removed files remain in the Git history.
+7. **Slide metadata.** The metadata of `presentation.pdf` still carries the title of the Canva template used to make the slides. The PDF is unchanged.
 
 ## 4. Future work (proposed, not implemented)
 

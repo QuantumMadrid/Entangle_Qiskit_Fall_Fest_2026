@@ -2,6 +2,8 @@
 
 **Team 13 · Qiskit Fall Fest Madrid 2026 · BasQ Track 1 (Quantum Chemistry)**
 
+*Authors: Ali, Aldara, Raquel, Ana and Alejandro Pastor*
+
 ![Qiskit 2.6.2](https://img.shields.io/badge/Qiskit-2.6.2-6929C4)
 ![PySCF 2.15.1](https://img.shields.io/badge/PySCF-2.15.1-2E7D32)
 ![Python ≥ 3.11](https://img.shields.io/badge/Python-%E2%89%A5%203.11-3776AB)
@@ -195,7 +197,6 @@ Stored outputs in the exploratory notebook include the following:
 │   │   ├── tablas/                    ← tables from the full run (CSV)
 │   │   └── salida_texto.txt           ← printed output of the full run
 │   └── HeH/                           ← HeH⁺ curve from the exploratory notebook
-├── submissions-equipo13/README.md     ← the team's original hackathon README (Spanish)
 ├── docs/
 │   ├── methodology.md                 ← detailed methodology
 │   ├── results.md                     ← all result tables in English + file index
@@ -273,7 +274,7 @@ The full list, including inconsistencies found during this review, is in [`docs/
 
 ## Team and acknowledgments
 
-- **Team 13**, Qiskit Fall Fest Madrid 2026. This repository is maintained by [@alejandropastor03](https://github.com/alejandropastor03).
+- **Team 13**, Qiskit Fall Fest Madrid 2026: **Ali, Aldara, Raquel, Ana and Alejandro Pastor** ([@alejandropastor03](https://github.com/alejandropastor03), repository maintainer).
 - The repository was created from the event template provided by the organizers (Quantum Madrid / Entangle). The template commits are theirs.
 - The work builds on the official BasQ tutorial by **B. Tirado**, *Ground-State Energy of a Molecule with VQE* (BasQ Qiskit Fall Fest 2026; tutorial code under Apache-2.0).
 - Thanks to Quantum Madrid, Entangle, BasQ, IBM Quantum and 42 Madrid – Fundación Telefónica for running the event.
@@ -300,5 +301,5 @@ The final notebook cites the following sources. Its reference list ends at [14],
 ## License and provenance
 
 - **License.** The repository has no LICENSE file. Under the event terms ([`BASES.md`](BASES.md), §5), each team owns its project, and submitting it publishes the project under an open license (Apache-2.0 by default).
-- **Original Spanish README.** The team's original README is preserved, byte for byte, at [`submissions-equipo13/README.md`](submissions-equipo13/README.md).
+- **Original Spanish README.** The team's original README (in Spanish) is preserved in the Git history, at commit `3729563`.
 - **How this documentation was written.** This README and `docs/` were rewritten after the event with AI assistance. The notebooks, code, results, figures and slides were not modified.
