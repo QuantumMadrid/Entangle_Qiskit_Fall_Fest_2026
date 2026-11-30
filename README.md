@@ -2,7 +2,7 @@
 
 **Team 13 · Qiskit Fall Fest Madrid 2026 · BasQ Track 1 (Quantum Chemistry)**
 
-*Authors: Ali, Aldara, Raquel, Ana and Alejandro Pastor*
+*Authors: Ali, Aldara, Raquel, Ana and Alejandro*
 
 ![Qiskit 2.6.2](https://img.shields.io/badge/Qiskit-2.6.2-6929C4)
 ![PySCF 2.15.1](https://img.shields.io/badge/PySCF-2.15.1-2E7D32)
