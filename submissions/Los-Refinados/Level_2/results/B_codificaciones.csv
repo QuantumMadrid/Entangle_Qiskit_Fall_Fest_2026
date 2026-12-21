@@ -1,0 +1,7 @@
+codificacion,qubits,mejor_kEUR,perdida_pct
+Oficial: 2 bits en todo,11,20612.12,8.73
+Crudos A y C con 3 bits,13,20688.1,8.4
+Temperaturas con 3 bits,13,20513.84,9.17
+Severidad con 3 bits,12,22224.64,1.59
+Todo con 3 bits,16,22387.38,0.87
+Nuestra: 9 qubits + severidad clásica,9,22226.07,1.59

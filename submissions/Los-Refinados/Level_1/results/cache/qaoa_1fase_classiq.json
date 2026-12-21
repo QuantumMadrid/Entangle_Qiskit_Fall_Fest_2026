@@ -1,0 +1,45 @@
+{
+ "source": "Ejecución real en Classiq Studio (ExecutionSession, backend='simulator') del QAOA de una fase (p = 1, 2, 3 encadenados con INTERP). Cifras copiadas del registro de la ejecución; los JSON/CSV crudos de las muestras se quedaron en el espacio de Studio y no están en el repo.",
+ "has_samples": false,
+ "config": {
+  "layers": 3,
+  "mixer": "cdu",
+  "lambda1_eur_t": 700.0,
+  "cvar": 0.05,
+  "scan_grid": [8, 6],
+  "scan_shots": 300,
+  "maxiter": 30,
+  "train_shots": 600,
+  "final_shots": 20000,
+  "max_width": 14
+ },
+ "wall_s": 531,
+ "stages": [
+  {
+   "p": 1,
+   "x_uniform_measured": 1.6
+  },
+  {
+   "p": 2,
+   "x_uniform_measured": 7.4
+  },
+  {
+   "p": 3,
+   "resources": {"width": 14, "depth": 9453, "cx": 5738},
+   "P_opt_measured": 0.0009,
+   "x_uniform_measured": 14.7,
+   "training_shots_cumulative": 84000,
+   "shots_total_90_measured": 86558,
+   "metrics": {
+    "p_feasible": 0.3191,
+    "p_cdu_ok": 1.0,
+    "best_feasible": {"bits": "11010100010011", "margin": 16892.33}
+   }
+  }
+ ],
+ "notes": [
+  "final_shots = 20000 es el valor del comando del tutorial usado en Studio; encaja con P(opt) = 0,0009 = 18/20 000.",
+  "Para p=1 y p=2 solo se guardó la mejora frente al azar (x1,6 y x7,4); sus recursos de síntesis no se guardaron.",
+  "shots_total_90_measured = shots de entrenamiento (84 000) + shots para ver el óptimo con un 90 % tras entrenar."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "source": "level2_quantum_v2.ipynb (team), saved outputs",
+ "grover_table_oracle": {
+  "2a_11q": {
+   "width": 11,
+   "depth": 13762,
+   "cx": 8546
+  },
+  "2a_13q": {
+   "width": 13,
+   "depth": 25110,
+   "cx": 14858
+  },
+  "2a_15q": {
+   "width": 15,
+   "depth": 51246,
+   "cx": 39634
+  }
+ },
+ "coherent_arithmetic_demo": {
+  "width": 28,
+  "depth": 1727,
+  "cx": 1590
+ },
+ "validation_15q": {
+  "grover_iterations": 2,
+  "P_marked_measured": 0.96,
+  "P_marked_theory": 0.948,
+  "shots": 1000
+ },
+ "level1_grover_orac90": {
+  "N": [
+   1024,
+   4096,
+   16384
+  ],
+  "orac90": [
+   83.6,
+   199.0,
+   397.8
+  ]
+ }
+}
