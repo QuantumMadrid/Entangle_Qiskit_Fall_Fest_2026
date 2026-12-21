@@ -1,0 +1,26 @@
+{
+ "bits_por_registro": 6,
+ "registers": {
+  "M": {
+   "width": 23,
+   "depth": 239,
+   "cx": 247,
+   "estados_medidos": 1580,
+   "discrepancias": 0
+  },
+  "S": {
+   "width": 23,
+   "depth": 692,
+   "cx": 539,
+   "estados_medidos": 1572,
+   "discrepancias": 0
+  },
+  "C": {
+   "width": 22,
+   "depth": 198,
+   "cx": 192,
+   "estados_medidos": 1585,
+   "discrepancias": 0
+  }
+ }
+}

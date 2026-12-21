@@ -1,0 +1,55 @@
+{
+  "final_shots": 2000,
+  "P_feasible": 0.193,
+  "P_optimal": 0.0,
+  "best_bits": "11010100000010",
+  "best_margin_kEUR": 15927.999999999975,
+  "gap_to_discrete": 0.0570870414586501,
+  "estimated_final_shots_90": null,
+  "method": "Classiq QAOA",
+  "plan_qubits": 14,
+  "N": 16384,
+  "p": 1,
+  "seed": 7,
+  "training_evaluations": 13,
+  "training_shots": 2600,
+  "total_shots": 4600,
+  "found_optimum_any_sample": false,
+  "first_success_job_end_budget": null,
+  "any_sample_best": {
+    "final_shots": 4600,
+    "P_feasible": 0.19782608695652174,
+    "P_optimal": 0.0,
+    "best_bits": "11010100000010",
+    "best_margin_kEUR": 15927.999999999975,
+    "gap_to_discrete": 0.0570870414586501,
+    "estimated_final_shots_90": null
+  },
+  "params": [
+    4.727590651355011,
+    2.818680285825393
+  ],
+  "synthesis_seconds": 8.154325699004403,
+  "wall_seconds": 2016.0280377460003,
+  "resources": {
+    "width": 14,
+    "depth": 32732,
+    "count_ops": {
+      "rz": 16383,
+      "cx": 16382,
+      "h": 14,
+      "rx": 14
+    },
+    "two_qubit_gates": 16382,
+    "unclassified_operations": [],
+    "metrics_status": "measured"
+  },
+  "objective_preprocessing": "Full enumeration: 2^n refinery evaluations and exact tabulated Walsh/Gray phase; simulator shortcut",
+  "classical_LP_calls": 0,
+  "optimizer_success": true,
+  "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+  "cached_validation_seconds": 4.070649110006343,
+  "phase_encoding": "exact reward-table Walsh/Gray CX-RZ phase",
+  "phase_preprocessing_evaluations": 16384,
+  "phase_preprocessing_seconds": 0.11585505900438875
+}

@@ -1,0 +1,16 @@
+{
+  "final_shots": 1000,
+  "P_feasible": 0.199,
+  "P_optimal": 0.0,
+  "best_bits": "11010100000000",
+  "best_margin_kEUR": 15777.999999999975,
+  "gap_to_discrete": 0.06596680940071456,
+  "estimated_final_shots_90": null,
+  "params": [
+    3.927590651355011,
+    2.818680285825393
+  ],
+  "sampling_seconds": 933.1142138170035,
+  "additional_shots": 1000,
+  "current_training_run_plus_extra_shots": 1300
+}

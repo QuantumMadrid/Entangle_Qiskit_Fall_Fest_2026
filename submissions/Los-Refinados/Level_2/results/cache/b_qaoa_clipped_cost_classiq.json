@@ -1,0 +1,85 @@
+{
+ "source": "Classiq run of b_qaoa_clipped_cost_classiq.json",
+ "polynomial_terms": 81,
+ "synthesis": {
+  "1": {
+   "width": 9,
+   "depth": 1008,
+   "cx": 510,
+   "synthesis_s": 94.2
+  },
+  "2": {
+   "width": 9,
+   "depth": 2015,
+   "cx": 1020,
+   "synthesis_s": 95.3
+  }
+ },
+ "validation": [
+  {
+   "p": 1,
+   "P_optimum_measured": 0.007,
+   "P_optimum_ideal": 0.010764820191139429,
+   "P_feasible_measured": 0.7275,
+   "P_feasible_ideal": 0.7271093596377306
+  },
+  {
+   "p": 2,
+   "P_optimum_measured": 0.025,
+   "P_optimum_ideal": 0.03138902605510127,
+   "P_feasible_measured": 0.726,
+   "P_feasible_ideal": 0.7356271785810401
+  }
+ ],
+ "training": {
+  "iterations": 9,
+  "training_shots": 9000,
+  "P_optimum_final": 0.036,
+  "P_feasible_final": 0.737,
+  "shots_to_90_after_training": 63,
+  "queries_to_90": 9063,
+  "best_mode_index": 279,
+  "is_optimum": true,
+  "verified_margin": 22226.070914717428,
+  "feasible": true,
+  "minutes": 0.8
+ },
+ "history": [
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.042
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.023
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.028
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.03
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.033
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.032
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.032
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.031
+  },
+  {
+   "cvar": 0.0,
+   "P_optimo": 0.027
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+espacio,N,metodo,q90,teoria,config
+"2b (11 q, modo + LP)",2048,Búsqueda aleatoria,4688.1,4715.694270451806,
+"2b (11 q, modo + LP)",2048,Simulated annealing,3105.9000000000005,,"L=20, T0=8000, λ=3000"
+"2b (11 q, modo + LP)",2048,Enumeración,1843.2,1843.2,
+"2a (15 q, importación 50)",32768,Búsqueda aleatoria,73006.30000000002,75451.1083272289,
+"2a (15 q, importación 50)",32768,Simulated annealing,21770.100000000002,,"L=200, T0=8000, λ=3000"
+"2a (15 q, importación 50)",32768,Enumeración,29491.2,29491.2,

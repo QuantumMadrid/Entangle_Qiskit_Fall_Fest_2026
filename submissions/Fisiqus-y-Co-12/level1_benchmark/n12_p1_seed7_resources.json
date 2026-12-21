@@ -1,0 +1,21 @@
+{
+  "width": 20,
+  "depth": 2153,
+  "count_ops": {
+    "cx": 1668,
+    "t": 370,
+    "tdg": 362,
+    "u2": 322,
+    "rz": 290,
+    "u": 194,
+    "u3": 153,
+    "u1": 45,
+    "x": 42,
+    "h": 26,
+    "s": 24,
+    "p": 23,
+    "rx": 12
+  },
+  "two_qubit_gates": 1668,
+  "unclassified_operations": []
+}

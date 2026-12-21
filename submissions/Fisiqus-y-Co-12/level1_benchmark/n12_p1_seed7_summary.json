@@ -1,0 +1,59 @@
+{
+  "final_shots": 2000,
+  "P_feasible": 0.115,
+  "P_optimal": 0.001,
+  "best_bits": "11010100000000",
+  "best_margin_kEUR": 15777.999999999975,
+  "gap_to_discrete": 0.0,
+  "estimated_final_shots_90": 2302,
+  "method": "Classiq QAOA",
+  "plan_qubits": 12,
+  "N": 4096,
+  "p": 1,
+  "seed": 7,
+  "training_evaluations": 12,
+  "training_shots": 2400,
+  "total_shots": 4400,
+  "found_optimum_any_sample": true,
+  "first_success_job_end_budget": 1800,
+  "any_sample_best": {
+    "final_shots": 4400,
+    "P_feasible": 0.11136363636363636,
+    "P_optimal": 0.0006818181818181819,
+    "best_bits": "11010100000000",
+    "best_margin_kEUR": 15777.999999999975,
+    "gap_to_discrete": 0.0,
+    "estimated_final_shots_90": 3376
+  },
+  "params": [
+    4.727590651355011,
+    2.818680285825393
+  ],
+  "synthesis_seconds": 30.990432349000912,
+  "wall_seconds": 205.54193573200246,
+  "resources": {
+    "width": 20,
+    "depth": 2153,
+    "count_ops": {
+      "cx": 1668,
+      "t": 370,
+      "tdg": 362,
+      "u2": 322,
+      "rz": 290,
+      "u": 194,
+      "u3": 153,
+      "u1": 45,
+      "x": 42,
+      "h": 26,
+      "s": 24,
+      "p": 23,
+      "rx": 12
+    },
+    "two_qubit_gates": 1668,
+    "unclassified_operations": []
+  },
+  "objective_preprocessing": "256 upstream quality cases -> Boolean cubes",
+  "classical_LP_calls": 0,
+  "optimizer_success": true,
+  "optimizer_message": "Return from COBYLA because the trust region radius reaches its lower bound."
+}
