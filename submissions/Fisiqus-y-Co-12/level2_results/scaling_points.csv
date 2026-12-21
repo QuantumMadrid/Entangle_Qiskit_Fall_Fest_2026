@@ -1,0 +1,8 @@
+level,method,N,Q90
+2b,enumeration,2048,2048
+2b,random search (theory),2048,4715
+2b,simulated annealing,2048,10180
+2b,QAOA p<=3 CVaR (twin),2048,1000
+2a,enumeration,131072,131072
+2a,random search (theory),131072,301804
+2a,simulated annealing,131072,12190
