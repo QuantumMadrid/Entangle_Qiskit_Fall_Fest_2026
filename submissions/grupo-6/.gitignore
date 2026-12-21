@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Node / frontend
+node_modules/
+*.tsbuildinfo
+backend/data/qaoa_cache/
+backend/data/advisor_classical_cache/
+backend/data/advisor_qaoa_cache/
+
+# Browser automation artifacts
+.playwright-cli/
+output/
+
+# Logs / OS
+*.log
+.DS_Store
+.env
+/results/figures/plotly/
